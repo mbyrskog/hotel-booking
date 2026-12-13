@@ -8,6 +8,4 @@ import { Footer } from './layout/footer/footer';
   imports: [RouterOutlet, Header, Footer],
   templateUrl: './app.html',
 })
-export class App {
-  title = 'hotel-booking';
-}
+export class App {}
